@@ -218,8 +218,8 @@ var FAM=[
 var LET=['בּ','ג','ד','ל','מ','נ','ס','ר','תּ','ק','פּ','כּ','שׁ','ז','ט'];
 /* reading tower: sentences that grow word by word */
 var TOWER=[
- ['הַנְּסִיכָה','רָאֲתָה','דְּרָקוֹן','קָטָן','בַּגִּנָּה.'],
- ['הַפֵיָה','הַקְּטַנָּה','עָפָה','מֵעַל','הָאַרְמוֹן.'],
+ ['הַנְּסִיכָה','שִׁירָן','רָאֲתָה','דְּרָקוֹן','קָטָן','בַּגִּנָּה.'],
+ ['הַפֵיָה','הַקְּטַנָּה','עָפָה','אֶל','שִׁירָן.'],
  ['הֶחָתוּל','שֶׁל','שִׁירָן','אוֹהֵב','לִישֹׁן','בַּשֶּׁמֶשׁ.'],
  ['הַחַד־קֶרֶן','רָץ','מַהֵר','אֶל','הַיַּעַר.'],
  ['הָאַרְנָב','מָצָא','גֶּזֶר','גָּדוֹל','וְשָׂמַח.'],
@@ -227,19 +227,21 @@ var TOWER=[
  ['הַכֶּלֶב','הֶחָמוּד','קָפַץ','לְתוֹךְ','הַשְּׁלוּלִית.'],
  ['הַקּוֹסֵם','הָפַךְ','אֶת','הַצְּפַרְדֵּעַ','לְנָסִיךְ.'],
  ['הַפַּרְפַּר','נָח','עַל','פֶּרַח','וָרֹד.'],
- ['שִׁירָן','וְהַפֵיָה','אָפוּ','עוּגָה','מְתוּקָה.']
+ ['שִׁירָן','וְהַפֵיָה','אָפוּ','עוּגָה','מְתוּקָה.'],
+ ['שִׁירָן','קוֹרֵאת','יָפֶה','יוֹתֵר','מִיּוֹם','לְיוֹם.'],
+ ['הַחַד־קֶרֶן','שֶׁל','שִׁירָן','אוֹהֵב','לֶאֱכֹל','תּוּתִים.']
 ];
 /* sentence + picture: [sentence, right picture, wrong, wrong] */
 var SENT=[
- ['הַנְּסִיכָה רוֹכֶבֶת עַל סוּס.','👸🐴','👸🐢','🤴🐴'],
+ ['שִׁירָן רוֹכֶבֶת עַל סוּס.','👸🐴','👸🐢','🤴🐴'],
  ['הַדְּרָקוֹן יָשֵׁן לְיַד הָאַרְמוֹן.','🐉😴🏰','🐉🔥🏰','🦖😴🏰'],
- ['הַפֵיָה נָתְנָה לַיַּלְדָּה פֶּרַח.','🧚🌸👧','🧚🎈👧','🧚🌸👦'],
+ ['הַפֵיָה נָתְנָה לְשִׁירָן פֶּרַח.','🧚🌸👧','🧚🎈👧','🧚🌸👦'],
  ['הֶחָתוּל שׁוֹתֶה חָלָב.','🐱🥛','🐶🥛','🐱🍰'],
  ['הַכֶּלֶב רָץ אַחֲרֵי הַכַּדּוּר.','🐕⚽','🐕🦴','🐈⚽'],
  ['הַקּוֹסֵם הוֹצִיא אַרְנָב מֵהַכּוֹבַע.','🎩🐰','🎩🕊️','👑🐰'],
  ['הַנָּסִיךְ שָׂם כֶּתֶר עַל הָרֹאשׁ.','🤴👑','🤴🎩','👸👑'],
  ['הַפִּיל מַתִּיז מַיִם.','🐘💦','🐘🍎','🦒💦'],
- ['הַנְּסִיכָה אוֹכֶלֶת עוּגָה.','👸🍰','👸🍎','🧚🍰'],
+ ['הַנְּסִיכָה שִׁירָן אוֹכֶלֶת עוּגָה.','👸🍰','👸🍎','🧚🍰'],
  ['הַצִּפּוֹר יוֹשֶׁבֶת עַל הָעֵץ.','🐦🌳','🐦🏠','🦋🌳'],
  ['בַּלַּיְלָה יֵשׁ יָרֵחַ וְכוֹכָבִים.','🌙⭐','☀️⭐','🌙☁️'],
  ['הַקּוֹף אוֹכֵל בַּנָּנָה.','🐒🍌','🐒🍎','🐘🍌'],
@@ -254,11 +256,11 @@ var STORIES=[
   qs:[['אֵיפֹה שִׁירָן מָצְאָה אֶת הַפֵיָה?','בַּגִּנָּה','בַּבַּיִת','בְּבֵית הַסֵּפֶר'],
       ['מָה קָרָה לַפֵיָה?','הַכָּנָף שֶׁלָּהּ נִשְׁבְּרָה','הִיא הָיְתָה רְעֵבָה','הִיא אִבְּדָה אֶת הַשַּׁרְבִיט'],
       ['מָתַי הַפֵיָה עָפָה הַבַּיְתָה?','בָּעֶרֶב','בַּבֹּקֶר','בַּצָּהֳרַיִם']]},
- {t:'הַדְּרָקוֹן שֶׁפָּחַד',x:'בְּאַרְמוֹן גָּדוֹל גָּר דְּרָקוֹן יָרֹק. כֻּלָּם חָשְׁבוּ שֶׁהוּא אַמִּיץ, אֲבָל הוּא פָּחַד מֵהַחֹשֶׁךְ. הַנְּסִיכָה נָתְנָה לוֹ פָּנָס קָטָן. מֵאָז הַדְּרָקוֹן יָשֵׁן בְּשֶׁקֶט כָּל לַיְלָה.',
+ {t:'הַדְּרָקוֹן שֶׁפָּחַד',x:'בְּאַרְמוֹן גָּדוֹל גָּר דְּרָקוֹן יָרֹק. כֻּלָּם חָשְׁבוּ שֶׁהוּא אַמִּיץ, אֲבָל הוּא פָּחַד מֵהַחֹשֶׁךְ. הַנְּסִיכָה שִׁירָן נָתְנָה לוֹ פָּנָס קָטָן. מֵאָז הַדְּרָקוֹן יָשֵׁן בְּשֶׁקֶט כָּל לַיְלָה.',
   qs:[['מִמָּה פָּחַד הַדְּרָקוֹן?','מֵהַחֹשֶׁךְ','מֵהַנְּסִיכָה','מִכְּלָבִים'],
-      ['מָה הַנְּסִיכָה נָתְנָה לַדְּרָקוֹן?','פָּנָס','עוּגָה','כֶּתֶר'],
+      ['מָה שִׁירָן נָתְנָה לַדְּרָקוֹן?','פָּנָס','עוּגָה','כֶּתֶר'],
       ['אֵיזֶה צֶבַע הָיָה הַדְּרָקוֹן?','יָרֹק','אָדֹם','כָּחֹל']]},
- {t:'הָאַרְנָב וְהַגֶּזֶר',x:'אַרְנָב קָטָן חִפֵּשׂ אֹכֶל בַּשָּׂדֶה. הוּא מָצָא גֶּזֶר עֲנָקִי, אֲבָל לֹא הִצְלִיחַ לְהָרִים אוֹתוֹ. הוּא קָרָא לַחֲבֵרִים שֶׁלּוֹ, וְכֻלָּם מָשְׁכוּ יַחַד. בַּסּוֹף הֵם אָכְלוּ אֶת הַגֶּזֶר בְּיַחַד.',
+ {t:'הָאַרְנָב וְהַגֶּזֶר',x:'אַרְנָב קָטָן שֶׁל שִׁירָן חִפֵּשׂ אֹכֶל בַּשָּׂדֶה. הוּא מָצָא גֶּזֶר עֲנָקִי, אֲבָל לֹא הִצְלִיחַ לְהָרִים אוֹתוֹ. הוּא קָרָא לַחֲבֵרִים שֶׁלּוֹ, וְכֻלָּם מָשְׁכוּ יַחַד. בַּסּוֹף הֵם אָכְלוּ אֶת הַגֶּזֶר בְּיַחַד.',
   qs:[['מָה מָצָא הָאַרְנָב?','גֶּזֶר עֲנָקִי','תַּפּוּחַ אָדֹם','עוּגָה גְּדוֹלָה'],
       ['לָמָּה הָאַרְנָב קָרָא לַחֲבֵרִים?','כִּי הַגֶּזֶר הָיָה כָּבֵד','כִּי הוּא פָּחַד','כִּי הוּא רָצָה לְשַׂחֵק'],
       ['מָה הֵם עָשׂוּ בַּסּוֹף?','אָכְלוּ יַחַד','הָלְכוּ לִישֹׁן','שָׁרוּ שִׁיר']]},
@@ -283,14 +285,14 @@ var STORIES=[
       ['מִי מָצָא אֶת הַשַּׁרְבִיט?','יַנְשׁוּף','חָתוּל','נְסִיכָה'],
       ['אֵיפֹה הָיָה הַשַּׁרְבִיט?','עַל עֵץ גָּבוֹהַּ','בְּתוֹךְ הַבַּיִת','בַּיָּם']]}
 ];
-var PRAISE=['כָּל הַכָּבוֹד!','יוֹפִי!','מְצֻיָּן!','נֶהְדָּר!','וָאוּ!','קְסוּם!','אַלּוּפָה!'];
+var PRAISE=['כָּל הַכָּבוֹד, שִׁירָן!','יוֹפִי, שִׁירָן!','מְצֻיָּן!','שִׁירָן, אַתְּ אַלּוּפָה!','וָאוּ!','קְסוּם, שִׁירָן!','נֶהְדָּר!'];
 var MODES={
   magic:{c:'purple',title:'מִלָּה מְכֻשֶּׁפֶת',n:10,glyph:'🪄',desc:'מוצאים את המילה עם הניקוד הנכון',sec:'nq'},
   twins:{c:'pink',title:'תְּאוֹמֵי צְלִילִים',n:10,glyph:'מֵ=מֶ',desc:'איזו הברה נשמעת אותו דבר?',sec:'nq'},
   flash:{c:'teal',title:'מִלָּה נֶעֱלֶמֶת',n:10,glyph:'👀',desc:'המילה מופיעה ונעלמת. זוכרים אותה?',sec:'fl'},
-  tower:{c:'orange',title:'מִגְדַּל קְרִיאָה',n:3,glyph:'🏰',desc:'קוראים משפט שגדל, ואז על זמן',sec:'fl'},
+  tower:{c:'orange',title:'הַמִּגְדָּל שֶׁל שִׁירָן',n:3,glyph:'🏰',desc:'קוראים משפט שגדל, ואז על זמן',sec:'fl'},
   pics:{c:'blue',title:'מִשְׁפָּט וּתְמוּנָה',n:8,glyph:'🖼️',desc:'קוראים משפט ובוחרים תמונה',sec:'cm'},
-  story:{c:'green',title:'סִפּוּרֵי הַמַּמְלָכָה',n:3,glyph:'📖',desc:'קוראים סיפור קצר ועונים על שאלות',sec:'cm'}
+  story:{c:'green',title:'הַסִּפּוּרִים שֶׁל שִׁירָן',n:3,glyph:'📖',desc:'קוראים סיפור קצר ועונים על שאלות',sec:'cm'}
 };
 
 /* ---------- helpers ---------- */
@@ -424,7 +426,7 @@ function answer(i,btn){
   }else{
     S.first=false;btn.classList.add('no');btn.disabled=true;
     tone(BAD);fb.className='fb heb try';
-    fb.textContent=S.mode==='story'?'נְנַסֶּה שׁוּב. אֶפְשָׁר לִקְרֹא שׁוּב אֶת הַסִּפּוּר':S.mode==='twins'?S.cur.fam.tip:'נְנַסֶּה שׁוּב';
+    fb.textContent=S.mode==='story'?'נְנַסֶּה שׁוּב, שִׁירָן. הַתְּשׁוּבָה מְחַכָּה לָךְ בַּסִּפּוּר':S.mode==='twins'?S.cur.fam.tip:'נְנַסֶּה שׁוּב, שִׁירָן';
   }
 }
 function next(){
@@ -461,7 +463,7 @@ function tickTimer(){
 /* ---------- exit confirm ---------- */
 function showConfirm(){
   if(document.getElementById('exitModal'))return;
-  $app.insertAdjacentHTML('beforeend','<div class="modal" id="exitModal" role="dialog" aria-modal="true" aria-labelledby="exitTitle"><div class="sheet"><div class="face" aria-hidden="true">🤔</div><h2 class="heb" id="exitTitle">לָצֵאת מֵהַמִּשְׂחָק?</h2><p class="heb">הַסִּבּוּב יַתְחִיל מֵהַהַתְחָלָה</p><button class="btn go heb" data-act="stay">מַמְשִׁיכִים לְשַׂחֵק</button><button class="btn heb" data-act="leave">יוֹצְאִים</button></div></div>');
+  $app.insertAdjacentHTML('beforeend','<div class="modal" id="exitModal" role="dialog" aria-modal="true" aria-labelledby="exitTitle"><div class="sheet"><div class="face" aria-hidden="true">🤔</div><h2 class="heb" id="exitTitle">שִׁירָן, לָצֵאת מֵהַמִּשְׂחָק?</h2><p class="heb">הַסִּבּוּב יַתְחִיל מֵהַהַתְחָלָה</p><button class="btn go heb" data-act="stay">מַמְשִׁיכִים לְשַׂחֵק</button><button class="btn heb" data-act="leave">יוֹצְאִים</button></div></div>');
 }
 function hideConfirm(){var m=document.getElementById('exitModal');if(m)m.remove();}
 function leaveGame(){
@@ -481,7 +483,7 @@ function renderHome(){
   var note='';
   if(!('speechSynthesis' in window))note='המכשיר הזה לא יכול להקריא בקול. אפשר לשחק גם בלי, או לפתוח את הקישור בדפדפן Chrome או Safari.';
   else if(voicesKnown&&!heVoice)note='אין במכשיר קול בעברית, ולכן כפתור הרמקול לא יקריא. ההוראות לתיקון נמצאות בכפתור "למבוגרים".';
-  return '<header class="hello"><div><h1 class="heb">שָׁלוֹם שִׁירָן! 👑</h1><p class="heb">בּוֹאִי לַמַּמְלָכָה הַקְּסוּמָה</p></div>'+
+  return '<header class="hello"><div><h1 class="heb">שָׁלוֹם שִׁירָן! 👑</h1><p class="heb">בּוֹאִי לַמַּמְלָכָה הַקְּסוּמָה שֶׁלָּךְ</p></div>'+
     '<div class="pill" aria-label="'+S.total+' כוכבים">'+STAR+'<b>'+S.total+'</b></div></header>'+
     '<p class="sec heb">✨ נִקּוּד</p><div class="tiles">'+tile('magic')+tile('twins')+'</div>'+
     '<p class="sec heb">⚡ קְרִיאָה שׁוֹטֶפֶת</p><div class="tiles">'+tile('flash')+tile('tower')+'</div>'+
@@ -497,8 +499,8 @@ function renderGame(){
   var c=S.cur,m=MODES[S.mode],prompt='',q='',opts='',cols='c1',tip='',say=true,extra='';
   if(S.mode==='magic'){
     prompt='<div class="pic" aria-hidden="true">'+c.w.pic+'</div>';
-    q='אֵיזוֹ מִלָּה כְּתוּבָה נָכוֹן?';opts=optBtns('wordbig');
-    tip='<p class="tip heb">🧙‍♀️ הַמְּכַשֵּׁפָה בִּלְבְּלָה אֶת הַנִּקּוּד. קִרְאִי כָּל מִלָּה לְאַט!</p>';
+    q='שִׁירָן, אֵיזוֹ מִלָּה כְּתוּבָה נָכוֹן?';opts=optBtns('wordbig');
+    tip='<p class="tip heb">🧙‍♀️ הַמְּכַשֵּׁפָה בִּלְבְּלָה אֶת הַנִּקּוּד. שִׁירָן, קִרְאִי כָּל מִלָּה לְאַט!</p>';
   }else if(S.mode==='twins'){
     prompt='<div class="big heb">'+c.target+'</div>';say=false;
     q='אֵיזוֹ הֲבָרָה נִשְׁמַעַת בְּדִיּוּק אוֹתוֹ דָּבָר?';cols='c2';opts=optBtns('sylopt');
@@ -506,10 +508,10 @@ function renderGame(){
   }else if(S.mode==='flash'){
     if(c.phase==='show'){
       prompt='<div class="flashword heb">'+c.w.w+'</div>';say=false;
-      q='מִסְתַּכְּלִים טוֹב...';opts='<div class="wait heb">👀</div>';
+      q='שִׁירָן, תִּסְתַּכְּלִי טוֹב...';opts='<div class="wait heb">👀</div>';
     }else{
       prompt='<div class="hidden-q" aria-hidden="true">?</div><button class="again heb" data-act="reshow">לְהַרְאוֹת שׁוּב</button>';say=false;
-      q='אֵיזוֹ מִלָּה רָאִית?';cols='c2';opts=optBtns('wordmid');
+      q='אֵיזוֹ מִלָּה רָאִית, שִׁירָן?';cols='c2';opts=optBtns('wordmid');
     }
   }else if(S.mode==='pics'){
     prompt='<p class="sentence heb">'+c.s+'</p>';
@@ -525,10 +527,10 @@ function renderGame(){
       for(var i=1;i<=c.line;i++)lines+='<p class="tline heb'+(i===c.line?' now':'')+'">'+c.w.slice(0,i).join(' ')+'</p>';
       prompt='<div class="tower">'+lines+'</div>';
       if(c.phase==='build'){
-        q=c.line===1?'קִרְאִי בְּקוֹל אֶת הַשּׁוּרָה הַחֲדָשָׁה':'עוֹד מִלָּה! קִרְאִי שׁוּב אֶת כָּל הַשּׁוּרָה';
+        q=c.line===1?'שִׁירָן, קִרְאִי בְּקוֹל אֶת הַשּׁוּרָה':'עוֹד מִלָּה! קִרְאִי שׁוּב אֶת כָּל הַשּׁוּרָה';
         opts='<div class="row"><button class="btn go heb" data-act="tw">קָרָאתִי! ✓</button></div>';
       }else{
-        q='עַכְשָׁו קִרְאִי אֶת כָּל הַמִּשְׁפָּט כְּמוֹ קוֹסֶמֶת, בְּלִי לַעֲצֹר!';
+        q='עַכְשָׁו, שִׁירָן, קִרְאִי אֶת כָּל הַמִּשְׁפָּט כְּמוֹ קוֹסֶמֶת, בְּלִי לַעֲצֹר!';
         opts='<div class="row"><button class="btn primary heb" data-act="tw">⏱ מַתְחִילִים</button></div>';
       }
     }else if(c.phase==='timing'){
@@ -537,7 +539,7 @@ function renderGame(){
     }else{
       var b=S.best[c.i];
       prompt='<p class="sentence heb">'+c.w.join(' ')+'</p><div class="timer">'+c.time.toFixed(1)+'</div>';say=false;
-      q='';extra='<p class="big-msg heb'+(c.rec?' record':'')+'">'+(c.rec?'🏆 שִׂיא חָדָשׁ! 🏆':pick(PRAISE))+'</p>'+
+      q='';extra='<p class="big-msg heb'+(c.rec?' record':'')+'">'+(c.rec?'🏆 שִׂיא חָדָשׁ, שִׁירָן! 🏆':pick(PRAISE))+'</p>'+
         (b&&!c.rec?'<p class="tip heb">הַשִּׂיא שֶׁלָּךְ בַּמִּשְׁפָּט הַזֶּה: '+b+' שְׁנִיּוֹת</p>':'');
       opts='<div class="row"><button class="btn primary heb" data-act="tw">מַמְשִׁיכִים ←</button></div>';
     }
@@ -556,7 +558,7 @@ function renderEnd(){
   for(var i=0;i<40;i++)conf+='<span style="left:'+(Math.random()*100).toFixed(1)+'%;background:'+pick(colors)+';animation-duration:'+(2.2+Math.random()*1.6).toFixed(2)+'s;animation-delay:'+(Math.random()*.8).toFixed(2)+'s"></span>';
   var n=S.round.length,st='';for(var j=0;j<n;j++)st+=j<S.stars?STAR:STAR_EMPTY;
   return '<div class="confetti" aria-hidden="true">'+conf+'</div>'+
-    '<section class="end"><h1 class="heb">כָּל הַכָּבוֹד, שִׁירָן! 👑</h1>'+
+    '<section class="end"><h1 class="heb">כָּל הַכָּבוֹד, הַנְּסִיכָה שִׁירָן! 👑</h1>'+
     '<div class="stars" aria-label="'+S.stars+' כוכבים מתוך '+n+'">'+st+'</div>'+
     '<p class="score heb">'+S.stars+' כּוֹכָבִים מִתּוֹךְ '+n+'</p>'+
     '<div class="row"><button class="btn primary heb" data-act="again">עוֹד פַּעַם</button><button class="btn heb" data-act="home">הַבַּיְתָה</button></div></section>';
