@@ -9,6 +9,9 @@ A Hebrew reading game for early readers. Every correct answer earns coins that t
 ## Features
 
 - Reading games grouped by skill: nikud, reading fluency and reading comprehension, from matching sentences to pictures to timed challenges and short stories
+- Math through language: word problems where the words tell you whether to add, subtract, multiply or divide, with hints
+- A memory game that pairs each word with its picture
+- "Who am I?" riddles and jokes where you find the funny answer
 - Words and instructions are read aloud in Hebrew
 - A shop and a kingdom that grows as the player learns
 - Progress is saved on the device
