@@ -1,5 +1,5 @@
 // keeps the game working offline after the first visit
-const CACHE='shiran-v2';
+const CACHE='shiran-v3';
 const FILES=['./','index.html','manifest.json','icon-192.png','icon-512.png','icon-180.png'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES)));self.skipWaiting();});
 // only remove this app's old caches (Shaked's game lives on the same site)
