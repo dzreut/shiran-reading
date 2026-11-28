@@ -816,11 +816,11 @@ function renderHome(){
     '<div class="side"><div class="pill" aria-label="'+c+' כוכבים">'+STAR+'<b>'+c+'</b></div><button class="mini" data-act="kingdom" aria-label="הממלכה שלי">'+kingdomSvg(S.own,true)+'</button></div></header>'+
     '<div class="goal"><p class="heb">'+shopHint()+'</p>'+(g?'<div class="bar2"><i style="width:'+Math.round(100*gl/gp)+'%"></i><span dir="ltr">'+gl+' / '+gp+'</span></div>':'')+'</div>'+
     '<div class="shoprow"><button class="shopbtn t-pink heb" data-act="shop">🛍️ הַחֲנוּת</button><button class="shopbtn t-purple heb" data-act="kingdom">🏰 הַמַּמְלָכָה שֶׁלִּי</button></div>'+
+    '<p class="sec heb">🧮 חֶשְׁבּוֹן בְּמִלִּים</p><div class="tiles">'+tile('math',true,true)+'</div>'+
+    '<p class="sec heb">😄 חִידוֹת וּבְדִיחוֹת</p><div class="tiles">'+tile('memo',true,true)+tile('riddle',false,true)+tile('joke',false,true)+'</div>'+
     '<p class="sec heb">✨ נִקּוּד</p><div class="tiles">'+tile('magic')+tile('twins')+'</div>'+
     '<p class="sec heb">⚡ קְרִיאָה שׁוֹטֶפֶת</p><div class="tiles">'+tile('flash')+tile('tower')+tile('build',true)+'</div>'+
     '<p class="sec heb">💡 הֲבָנַת הַנִּקְרָא</p><div class="tiles">'+tile('pics')+tile('story')+tile('color',true)+'</div>'+
-    '<p class="sec heb">🧮 חֶשְׁבּוֹן בְּמִלִּים</p><div class="tiles">'+tile('math',true,true)+'</div>'+
-    '<p class="sec heb">😄 חִידוֹת וּבְדִיחוֹת</p><div class="tiles">'+tile('memo',true,true)+tile('riddle',false,true)+tile('joke',false,true)+'</div>'+
     (note?'<p class="note">'+note+'</p>':'')+
     '<div class="foot"><button class="ghost" data-act="settings">למבוגרים: התקדמות והגדרות</button>'+
     '<button class="round" data-act="sound" aria-pressed="'+S.sound+'" aria-label="'+(S.sound?'השתקה':'הפעלת צליל')+'">'+(S.sound?SPK:MUTE)+'</button></div>';
